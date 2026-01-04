@@ -1,0 +1,23 @@
+@import "./variables";
+
+//components
+@import "./componetns/helper";
+@import "./componetns/buttons";
+@import "./componetns/card";
+@import "./componetns/badge";
+@import "./componetns/img";
+@import "./componetns/icon";
+@import "./componetns/form";
+@import "./componetns/modal";
+@import "./componetns/breadcrumb";
+@import "./componetns/box";
+@import "./componetns/pagination";
+@import "./componetns/table";
+
+
+//layout
+@import "./layout/footer";
+@import "./layout/navbar";
+
+//plugin
+@import"./plugin/swiper";

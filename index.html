@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Amour</title>
+    <link rel="icon" type="image/png" href="./Images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg p-0 fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="./images/logo.png" alt="Logo" height="50" class="mb-md-3">
+                <h6 class="mb-0 fw-bold d-none d-md-block">Café Amour</h6>
+            </a>
+            <div class="d-lg-none ms-auto d-flex align-items-center">
+                <a href="./cart.html"
+                    class="text-decoration-none position-relative link-body-emphasis fw-semibold me-3">
+                    <i class="ri-shopping-cart-2-line fs-3"></i>
+                    <span
+                        class="position-absolute top-0 translate-middle badge p-1 mt-1 rounded-circle bg-danger text-white order-count">0+</span>
+                </a>
+                <button type="button" class="btn btn-primary text-nowrap me-2" data-bs-toggle="modal"
+                    data-bs-target="#exampleModalToggle">Sign Up</button>
+            </div>
+            <button class="navbar-toggler p-1 fs-2" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="ri-menu-line navbar-icon"></i>
+            </button>
+            <div class="collapse navbar-collapse navbar-custom" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link text-nowrap dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#categories">Beverages</a></li>
+                            <li><a class="dropdown-item" href="#categories">Bakery</a></li>
+                            <li><a class="dropdown-item" href="#categories">Desserts</a></li>
+                            <li><a class="dropdown-item" href="#categories">Snacks & Light Bites</a></li>
+                            <li><a class="dropdown-item" href="#categories">Specials</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="#blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="#reservation">Book a Table</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="./contactus.html">Contact Us</a>
+                    </li>
+                </ul>
+                <div class="d-none d-lg-flex align-items-center ms-auto" id="navbarSupportedContent">
+                    <a href="./cart.html"
+                        class="text-decoration-none position-relative link-body-emphasis fw-semibold me-3">
+                        <i class="ri-shopping-cart-2-line fs-3"></i>
+                        <span
+                            class="position-absolute top-0 translate-middle badge  p-1 mt-1  rounded-circle bg-danger text-white order-count">0+</span>
+                    </a>
+                    <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                        data-bs-target="#exampleModalToggle">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero-section -->
+    <section class="hero-section-primary vh-100 position-relative d-flex justify-content-center">
+        <div class="overlay"></div>
+        <div id="carouselExample" class="carousel slide carousel-fade position-absolute h-100 w-100 z-0"
+            data-bs-ride="carousel" data-bs-touch="false">
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="./images/hero-img2.JPG" class="d-block h-100 w-100 object-fit-cover" alt="...">
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="./images/hero-img7.jpeg" class="d-block h-100 w-100 object-fit-cover" alt="...">
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="./images/hero-img8.jpeg" class="d-block h-100 w-100 object-fit-cover" alt="...">
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="./images/hero-img9.jpeg" class="d-block h-100 w-100 object-fit-cover" alt="...">
+                </div>
+            </div>
+        </div>
+        <div
+            class="container d-flex justify-content-lg-end justify-content-center align-items-center z-2 text-lg-start text-center">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="section-title mb-0 mt-5 text-secondary fs-70">Brewed Moments, </h1>
+                    <h1 class="section-title text-secondary fs-70">Shared Stories</h1>
+                    <p class="mt-3 text-light">We don’t just serve drinks — we serve experiences, one cup at a time.</p>
+                    <a href="#categories"><button class="btn btn-primary mt-3"><i class="ri-cup-line"></i> View
+                            More</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- categories-section overview -->
+    <section class="section-lg section-bg-light overflow-hidden">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div
+                        class="d-flex flex-wrap justify-content-around align-items-center gap-3 text-center fw-semibold">
+                        <div>
+                            <img src="./images/icons8-hot-coffee-50.png" alt="coffee">
+                            <h6 class="text-primary">Hot Coffee</h6>
+                        </div>
+                        <div>
+                            <img src="./images/icons8-cold-coffee-50.png" alt="cold-coffee">
+                            <h6 class="text-primary">Cold Coffee</h6>
+                        </div>
+                        <div>
+                            <img src="./images/icons8-coffee-to-go-50.png" alt="cup-coffee">
+                            <h6 class="text-primary">Cup Coffee</h6>
+                        </div>
+                        <div>
+                            <img src="./images/icons8-dessert-50.png" alt="desert">
+                            <h6 class="text-primary">Dessert</h6>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About US-section -->
+    <section class="section-lg" id="about">
+        <div class="container">
+            <div class="row justify-content-between align-items-center">
+                <div class="col-lg-6 order-2 order-lg-1">
+                    <h2 class="border-start border-primary border-5 text-gradiant fw-bold ps-2 mt-lg-0 mt-5">
+                        Our Story</h2>
+                    <p class="section-des my-3">At Café Amour, our story begins with a simple love for coffee — not just
+                        as a drink, but as a ritual, a reason to gather, and a spark for conversation. What started as a
+                        tiny corner café has grown into a cozy space where community thrives over freshly brewed
+                        espresso, flaky pastries, and heartfelt moments. We believe every cup tells a story — of
+                        passion, craft, and connection. Whether you're here for your morning pick-me-up or an unhurried
+                        afternoon escape, Café Amour is where warmth lives in every sip.
+                    </p>
+                    <div class="d-flex flex-wrap mb-3">
+                        <span class="badge me-2 mb-2">100% Arabica Beans</span>
+                        <span class="badge me-2 mb-2">Cozy Ambience</span>
+
+                        <span class="badge me-2 mb-2">Artisan Pastries</span>
+
+                        <span class="badge me-2 mb-2">Friendly Baristas</span>
+                    </div>
+                    <button class="btn btn-sm btn-outline">
+                        Explore Our Story <i class="ri-leaf-line"></i>
+                    </button>
+                </div>
+
+                <div class="col-lg-5 offset-lg-1 order-1 order-lg-2 position-relative mb-4">
+
+                    <img src="./images/aboutus3-img-.jpg" alt="" class="img-fluid aboutus-img img-2 ">
+                    <img src="./images/aboutus1-img.jpg" alt="" class="img-fluid aboutus-img img-1">
+                    <img src="./images/aboutus2-img.jpg" alt="" class="img-fluid aboutus-img  img-3">
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories-section -->
+    <section class="section-lg section-bg-light" id="categories">
+        <div class="container">
+            <div class="row mb-3">
+                <div class="col-12 text-center">
+                    <h1 class="overflow-hidden fw-bold text-gradiant">Top Categories</h1>
+                    <p class="section-des">A delicious lineup of drinks, bites, and bakery favorites.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center mb-5">
+                <div class="col-sm-12 col-10">
+                    <div class="swiper category-swiper" id="swiper1">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="category-card">
+                                    <div class="category-img position-relative overflow-hidden">
+                                        <img src="./images/beverages.jpeg" alt="Beverages" class="img-fluid">
+                                        <div class="overlay"></div>
+                                        <div class="img-text text-center">
+                                            <h3 class="text-light">Beverages</h3>
+                                            <a href="./beverages.html" class="text-decoration-none text-white">Explore
+                                                Menu<i class="ri-arrow-right-line"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="category-card">
+                                    <div class="category-img position-relative overflow-hidden">
+                                        <img src="./images/bakery.jpg" alt="Bakery" class="img-fluid">
+                                        <div class="overlay"></div>
+                                        <div class="img-text text-center">
+                                            <h3 class="text-light">Bakery</h3>
+                                            <a href="./beverages.html" class="text-decoration-none text-white">Explore
+                                                Menu<i class="ri-arrow-right-line"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="category-card">
+                                    <div class="category-img position-relative overflow-hidden">
+                                        <img src="./images/desserts.jpg" alt="Dessert" class="img-fluid">
+                                        <div class="overlay"></div>
+                                        <div class="img-text text-center">
+                                            <h3 class="text-light">Desserts</h3>
+                                            <a href="./beverages.html" class="text-decoration-none text-white">Explore
+                                                Menu<i class="ri-arrow-right-line"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="category-card">
+                                    <div class="category-img position-relative overflow-hidden">
+                                        <img src="./images/snacks.jpg" alt="Snacks & Light Bites" class="img-fluid">
+                                        <div class="overlay"></div>
+                                        <div class="img-text text-center">
+                                            <h3 class="text-light">Snacks & Light Bites</h3>
+                                            <a href="./beverages.html" class="text-decoration-none text-white">Explore
+                                                Menu<i class="ri-arrow-right-line"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="category-card">
+                                    <div class="category-img position-relative overflow-hidden">
+                                        <img src="./images/special.jpg" alt="Specials" class="img-fluid">
+                                        <div class="overlay"></div>
+                                        <div class="img-text text-center">
+                                            <h3 class="text-light">Our Specials</h3>
+                                            <a href="./beverages.html" class="text-decoration-none text-white">Explore
+                                                Menu<i class="ri-arrow-right-line"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="row item-overview mb-3">
+                <div class="col-12 text-center">
+                    <h1 class="fw-bold text-gradiant">Signature Coffee Selection</h1>
+                    <p class="section-des">Discover our best-selling coffee blends, chosen for their rich flavor and
+                        artisanal quality.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-3 col-sm-6 col-10">
+                    <div class="card item-card overflow-hidden mb-lg-0 mb-3">
+                        <div class="card-body">
+                            <div class="card-img position-relative">
+                                <div
+                                    class="add-icon text-decoration-none text-white position-absolute end-0 bottom-0 lh-1 z-2">
+                                    <i class="ri-add-circle-fill fs-1"></i>
+                                </div>
+                                <div class="text-warning position-absolute z-2 top-0 left-0 ms-2 mt-1">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-line"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                                <img src="./images/beverages/classic-espresso.jpg" class="img-fluid card-img-top"
+                                    alt="...">
+                            </div>
+                            <h5 class="card-title mt-3">Classic Espresso</h5>
+                            <p class="small mb-2">Hot Beverages</p>
+                            <p class="card-text">Bold and intense shot brewed from freshly ground beans.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h4 class="card-amount">$30</h4>
+                                <a href="./cart.html" class="btn btn-sm btn-primary" type="button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-10">
+                    <div class="card item-card overflow-hidden mb-lg-0 mb-3">
+                        <div class="card-body">
+                            <div class="card-img position-relative">
+                                <div
+                                    class="add-icon text-decoration-none text-white position-absolute end-0 bottom-0 lh-1 z-2">
+                                    <i class="ri-add-circle-fill fs-1"></i>
+                                </div>
+                                <div class="text-warning position-absolute z-2  top-0 left-0 ms-2 mt-1">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-line"></i>
+                                </div>
+                                <img src="./images/beverages/velvet-latte.jpg" class="img-fluid card-img-top" alt="...">
+                            </div>
+                            <h5 class="card-title mt-3">Velvet Latte</h5>
+                            <p class="small mb-2">Non-Caffeinated</p>
+                            <p class="card-text">Silky steamed milk blended with smooth espresso.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h4 class="card-amount">$45</h4>
+                                <a href="./cart.html" class="btn btn-sm btn-primary" type="button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-10">
+                    <div class="card item-card overflow-hidden mb-lg-0 mb-3">
+                        <div class="card-body">
+                            <div class="card-img position-relative">
+                                <div
+                                    class="add-icon text-decoration-none text-white position-absolute end-0 bottom-0 lh-1 z-2">
+                                    <i class="ri-add-circle-fill fs-1"></i>
+                                </div>
+                                <div class="text-warning position-absolute z-2  top-0 left-0 ms-2 mt-1">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-line"></i>
+                                </div>
+                                <img src="./images/beverages/classic-croissant.jpg" class="img-fluid card-img-top"
+                                    alt="...">
+                            </div>
+                            <h5 class="card-title mt-3">Classic Croissant</h5>
+                            <p class="small mb-2">Bakery</p>
+                            <p class="card-text">Flaky, buttery pastry with a golden, crisp outer layer.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h4 class="card-amount">$100</h4>
+                                <a href="./cart.html" class="btn btn-sm btn-primary" type="button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-sm-6 col-10">
+                    <div class="card item-card overflow-hidden mb-lg-0 mb-3">
+                        <div class="card-body">
+                            <div class="card-img position-relative">
+                                <div
+                                    class="add-icon text-decoration-none text-white position-absolute end-0 bottom-0 lh-1 z-2">
+                                    <i class="ri-add-circle-fill fs-1"></i>
+                                </div>
+                                <div class="text-warning position-absolute z-2 top-0 left-0 ms-2 mt-1">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-half-line"></i>
+                                </div>
+                                <img src="./images/beverages/cheese-garlic-toast.jpeg" class="img-fluid card-img-top"
+                                    alt="...">
+                            </div>
+
+                            <h5 class="card-title mt-3">Cheese Garlic Toast</h5>
+                            <p class="small mb-2">Snacks & Light Bites</p>
+                            <p class="card-text">Crisp toast with melted cheese and garlic butter.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <h4 class="card-amount">$120</h4>
+                                <a href="./cart.html" class="btn btn-sm btn-primary" type="button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery-section -->
+    <section class="section-lg" id="gallery">
+        <div class="container">
+            <div class="row text-center justify-content-center align-items-center mb-5">
+                <div class="col-12">
+                    <h1 class="fw-bold text-gradiant">Our Café Moments</h1>
+                    <p class="text-muted">A glimpse into the warm ambience, handcrafted brews, and delightful bites that
+                        make every visit memorable.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 d-flex flex-md-wrap mb-md-0 mb-3">
+                    <div class="gallery-card me-md-0 me-3 mb-md-3 mb-0">
+                        <div class="gallery-img position-relative overflow-hidden">
+                            <img src="./images/coffee.jpg" alt="Coffee Cheers"
+                                class="img-fluid">
+                            <div class="overlay"></div>
+                            <div class="img-text d-flex flex-column justify-content-center align-items-center">
+                                <h3 class="text-center text-white">Coffee Cheers</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <div class="gallery-img position-relative overflow-hidden">
+                            <img src="./images/pizza.jpg" alt="Pizza with Friends"
+                                class="img-fluid">
+                            <div class="overlay"></div>
+                            <div class="img-text d-flex flex-column justify-content-center align-items-center">
+                                <h3 class="text-center text-white">Pizza with Friends</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-md-0 mb-3">
+                    <div class="gallery-card">
+                        <div class="gallery-img position-relative overflow-hidden">
+                            <img src="./images/cafeinterier.jpg" alt="Café Interior"
+                                class="img-fluid">
+                            <div class="overlay"></div>
+                            <div class="img-text d-flex flex-column justify-content-center align-items-center">
+                                <h3 class="text-center text-white">Café Interior</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex flex-md-wrap">
+                    <div class="gallery-card me-md-0 me-3 mb-md-3 mb-0">
+                        <div class="gallery-img position-relative overflow-hidden">
+                            <img src="./images/macrones.jpg" alt="Desserts & Macarons"
+                                class="img-fluid">
+                            <div class="overlay"></div>
+                            <div class="img-text d-flex flex-column justify-content-center align-items-center">
+                                <h3 class="text-center text-white">Desserts & Macarons</h3>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gallery-card">
+                        <div class="gallery-img position-relative overflow-hidden">
+                            <img src="./images/croissant.jpg" alt="Croissants & Coffee"
+                                class="img-fluid">
+                            <div class="overlay overflow-hidden"></div>
+                            <div class="img-text d-flex flex-column justify-content-center align-items-center">
+                                <h3 class="text-center text-white">Croissants & Coffee</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- testimonial-section -->
+    <section class="section-lg section-bg-dark">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-12">
+                    <h6 class="text-light">Testimonials</h6>
+                    <h1 class="fw-semibold text-secondary">Happy Customers</h1>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="swiper testimonial-swiper" id="swiper2">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="card testimonial-card position-relative overflow-hidden">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div class="like-icon" tabindex="0">
+                                            <div
+                                                class="like-icon-1 text-black position-absolute z-1 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-line"></i>
+                                            </div>
+                                            <div
+                                                class="like-icon-2 text-danger position-absolute z-2 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-fill"></i>
+                                            </div>
+                                        </div>
+                                        <img src="./images/user/user1.jpg" alt="user1" class="user-img z-1">
+                                        <div class="testimonial-content z-1">
+                                            <h4 class="card-title">Sarah L.</h4>
+                                            <p class="card-text">"Hands down the best coffee in town! The baristas
+                                                really know their craft, and the latte art is always a fun surprise."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card testimonial-card position-relative overflow-hidden">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div class="like-icon" tabindex="0">
+                                            <div
+                                                class="like-icon-1 text-black position-absolute z-1 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-line"></i>
+                                            </div>
+                                            <div
+                                                class="like-icon-2 text-danger position-absolute z-2 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-fill"></i>
+                                            </div>
+                                        </div>
+                                        <img src="./images/user/user2.jpg" alt="user2" class="user-img z-1">
+                                        <div class="testimonial-content z-1">
+                                            <h4 class="card-title">Ava S.</h4>
+                                            <p class="card-text">"A must-visit for coffee lovers. Clean, chill, and
+                                                perfectly brewed every time!"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card testimonial-card position-relative overflow-hidden">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div class="like-icon" tabindex="0">
+                                            <div
+                                                class="like-icon-1 text-black position-absolute z-1 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-line"></i>
+                                            </div>
+                                            <div
+                                                class="like-icon-2 text-danger position-absolute z-2 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-fill"></i>
+                                            </div>
+                                        </div>
+                                        <img src="./images/user/user3.jpg" alt="user4" class="user-img z-1">
+                                        <div class="testimonial-content z-1">
+                                            <h4 class="card-title">Liam T.</h4>
+                                            <p class="card-text">"Tried their seasonal special and it was delicious! You
+                                                can tell they care about quality."</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card testimonial-card position-relative overflow-hidden">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div class="like-icon" tabindex="0">
+                                            <div
+                                                class="like-icon-1 text-black position-absolute z-1 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-line"></i>
+                                            </div>
+                                            <div
+                                                class="like-icon-2 text-danger position-absolute z-2 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-fill"></i>
+                                            </div>
+                                        </div>
+                                        <img src="./images/user/user4.jpg" alt="user5" class="user-img z-1">
+                                        <div class="testimonial-content z-1">
+                                            <h4 class="card-title">Arjun P.</h4>
+                                            <p class="card-text">"I come here every morning before work. The coffee is
+                                                always consistent and the staff remembers my order. Feels like home."
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card testimonial-card position-relative overflow-hidden">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div class="like-icon" tabindex="0">
+                                            <div
+                                                class="like-icon-1 text-black position-absolute z-1 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-line"></i>
+                                            </div>
+                                            <div
+                                                class="like-icon-2 text-danger position-absolute z-2 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-fill"></i>
+                                            </div>
+                                        </div>
+                                        <img src="./images/user/user5.jpg" alt="user6" class="user-img z-1">
+                                        <div class="testimonial-content z-1">
+                                            <h4 class="card-title">Jonathan D.</h4>
+                                            <p class="card-text">"Amazing ambiance, friendly staff, and the pastries are
+                                                to die for. A perfect weekend spot!"</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="card testimonial-card position-relative overflow-hidden">
+                                    <div class="d-flex justify-content-between align-items-start">
+                                        <div class="like-icon" tabindex="0">
+                                            <div
+                                                class="like-icon-1 text-black position-absolute z-1 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-line"></i>
+                                            </div>
+                                            <div
+                                                class="like-icon-2 text-danger position-absolute z-2 bottom-0 end-0 fs-4 me-1 mb-1">
+                                                <i class="ri-heart-fill"></i>
+                                            </div>
+                                        </div>
+                                        <img src="./images/user/user6.jpg" alt="user3" class="user-img z-1">
+                                        <div class="testimonial-content z-1">
+                                            <h4 class="card-title"> Emily K.</h4>
+                                            <p class="card-text">"Such a cozy atmosphere and the cold brew is unmatched.
+                                                Great place to read, work, or catch up with friends."</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-pagination"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- blog-section -->
+    <section class="section-lg section-bg-light" id="blog">
+        <div class="container">
+            <div class="row justify-content-between align-items-center mb-5">
+                <div class="col-sm-6">
+                    <h2 class="border-start border-primary border-5 fw-bold text-gradiant ps-2 text-start">From Bean
+                        to Blog</h2>
+                    <p class="text-muted text-start">News, flavors, and updates from our café.</p>
+                </div>
+                <div class="col-sm-6">
+                    <div class="social-group-icon d-flex justify-content-sm-end align-items-center fs-4">
+                        <div class="social-icon me-2">
+                            <i class="ri-facebook-fill"></i>
+                        </div>
+                        <div class="social-icon me-2">
+                            <i class="ri-instagram-line"></i>
+                        </div>
+                        <div class="social-icon me-2">
+                            <i class="ri-twitter-line"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-12">
+                    <div class="card border-1 border-primary overflow-hidden mb-5 shadow">
+                       <div class="row align-items-stretch">
+                           <div class="col-lg-4 col-md-6 p-0">
+                               <img src="./images/blog1.jpg" class="img-fluid h-100 w-100 object-fit-cover" alt="...">
+                           </div>
+                           <div class="col-lg-8 col-md-6">
+                               <div class="card-body">
+                                   <h5 class="card-title my-3"> “Brewed to Perfection: Behind the Scenes of Our Coffee
+                                       Craft”</h5>
+                                   <p class="lh-base">
+                                      At our café, coffee isn’t just a beverage — it’s a deeply rooted ritual, a moment of pause in a busy world. Every cup we serve carries a story, beginning with the careful selection of ethically sourced beans from sustainable farms around the globe. We work closely with trusted growers to ensure every batch supports communities and protects the environment. Once the beans arrive at our café, the real magic begins.From mastering the perfect espresso shot to frothing milk with precision, they bring both skill and passion to every cup.......
+                                   </p>
+                                   <a href="#" class="text-decoration-none text-light-emphasis">Read More<i
+                                           class="ri-arrow-right-line"></i></a>
+                                   <div class="my-3 text-body-secondary">
+                                       <i class="ri-timer-2-line"></i><small>Last updated 3 mins ago</small>
+                                   </div>
+                               </div>
+                           </div>
+                       </div>
+                    </div>
+                </div> 
+                <div class="col-lg-12 ">
+                    <div class="card border-1 border-primary overflow-hidden mb-5 shadow">
+                        <div class="row align-items-stretch">
+                            <div class="col-lg-8 col-md-6 order-md-1 order-2">
+                                <div class="card-body">
+                                    <h5 class="card-title my-3">“5 Reasons Our Café Is Your Next Favorite Hangout Spot”
+                                    </h5>
+                                    <p>
+                                        Looking for a cozy spot to unwind, read, or work? Here’s why people keep
+                                        coming back:
+                                    </p>
+                                    <ul class="text-light-emphasis">
+                                        <li class="mb-1">Comfortable, stylish seating that creates the perfect environment for relaxation, conversation, or quiet time alone.</li>
+                                        <li class="mb-1">Warm, welcoming staff
+                                            Read why regulars call us their “second home.”</li>
+                                        <li class="mb-1">Handcrafted coffee and local pastries</li>
+                                        <li class="mb-1">Free high-speed Wi-Fi to keep you connected, whether you're working remotely or catching up online.</li>
+                                        <li class="mb-1">Soothing music and cozy lighting</li>
+                                    </ul>
+                                    <a href="#" class="text-decoration-none text-light-emphasis">Read More<i
+                                            class="ri-arrow-right-line"></i></a>
+                                    <div class="my-3 text-body-secondary">
+                                        <i class="ri-calendar-line"></i> <small>3 days ago</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 order-md-2 order-1 p-0">
+                                <img src="./images/blog2.jpg" class="img-fluid h-100 w-100 object-fit-cover" alt="...">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <div class="card border-1 border-primary overflow-hidden shadow">
+                         <div class="row align-items-stretch">
+                             <div class="col-lg-4 col-md-6  p-0">
+                                 <img src="./images/blog3.jpg" class="img-fluid h-100 w-100 object-fit-cover" alt="...">
+                             </div>
+                             <div class="col-lg-8 col-md-6">
+                                 <div class="card-body">
+                                     <h5 class="card-title my-3">“Seasonal Sips: What’s New on the Menu This Month”</h5>
+                                     <p class="lh-base">
+                                         As the seasons change, so do the flavors at our café. This month, we’re introducing a delightful array of seasonal beverages designed to warm your heart and awaken your taste buds. Enjoy the rich, velvety notes of our Pumpkin Spice Latte, topped with spiced whipped cream and a dash of cinnamon — perfect for cozy afternoons.Craving something cool and crisp? Try our Iced Apple Chai, blending crisp apple undertones with warm chai spices, ideal for transitional weather........ 
+                                     </p>
+                                     <a href="#" class="text-decoration-none text-light-emphasis">Read More<i
+                                             class="ri-arrow-right-line"></i></a>
+                                     <div class="my-3 text-body-secondary">
+                                         <i class="ri-calendar-line"></i> <small>December 13, 2025</small>
+                                     </div>
+                                 </div>
+                             </div>
+                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- booking-section -->
+    <section id="reservation">
+        <div class="img-effect booking-img  position-relative">
+            <div class="overlay position-absolute"></div>
+            <div
+                class="d-flex flex-column justify-content-center align-items-center position-absolute text-center top-0 start-0 w-100 h-100 z-2">
+                <p class="text-secondary fs-25 fw-medium mb-4">Book Now</p>
+                <h1 class="section-title text-light fw-semibold">Reserve Your Table Today</h1>
+                <button class="btn btn-custom mt-3" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+                    <i class="ri-reserved-line"></i> Make A Reservation</button>
+            </div>
+        </div>
+        <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+            aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-lg-5 d-lg-block d-none">
+                                <img src="./images/disacount-template.png" alt="" class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <div class="col-lg-7 col-12">
+                                <h2 class="text-gradiant fw-semibold mt-lg-4 text-center" id="staticBackdropLabel">Make
+                                    A Reservation</h2>
+                                <p class="text-muted mb-4 mb-lg-5 text-center">Booking Table<span class="fw-semibold">
+                                        +91 9999 000 999</span> We’ll confirm your reservation via phone.</p>
+                                <button type="button" class="btn btn-close top-0 end-0 mt-2 position-absolute"
+                                    data-bs-dismiss="modal" aria-label="Close"></button>
+                                <form class="row">
+                                    <div class="col-lg-6 col-12 mb-4">
+                                        <input type="text" class="form-control" placeholder="Your Name"
+                                            aria-label="Full name" name="yourname" required>
+                                    </div>
+                                    <div class="col-lg-6 col-12  mb-4">
+                                        <input type="email" class="form-control" placeholder="Email Address"
+                                            aria-label="Email address" name="email" required>
+                                    </div>
+                                    <div class="col-lg-4 col-12  mb-4">
+                                        <input type="tel" class="form-control" placeholder="Phone Number"
+                                            aria-label="Phoneno" name="phoneno" required>
+                                    </div>
+                                    <div class="col-lg-4 col-6  mb-4">
+                                        <input type="date" class="form-control" placeholder="MM/DD/YYYY"
+                                            aria-label="date of reservation" name="date" required>
+                                    </div>
+                                    <div class="col-lg-4 col-6 mb-4">
+                                        <input type="time" class="form-control" placeholder="Timimg"
+                                            aria-label="time of reservation" name="time" required>
+                                    </div>
+                                    <div class="col-lg-6 col-sm-6 col-12 mb-4">
+                                        <select class="form-select" aria-label="Default select example" name="persons"
+                                            required>
+                                            <option selected>Number Of Person</option>
+                                            <option value="1">Single / Solo Guest</option>
+                                            <option value="2">Couple / Two People</option>
+                                            <option value="3">Group (3-4 People)</option>
+                                            <option value="4">Family (4-6 People)</option>
+                                            <option value="5">Large Group (7+ People)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-lg-6 col-sm-6 col-12 mb-4">
+                                        <select class="form-select" aria-label="Default select example"
+                                            name="seatingopt" required>
+                                            <option selected>Select a Seating Option</option>
+                                            <option value="1">Indoor Table</option>
+                                            <option value="2">Outdoor Table</option>
+                                            <option value="3">Lounge Table</option>
+                                            <option value="4">Study/Work Table</option>
+                                            <option value="5">VIP or Reserved Table</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12 mb-lg-5 mb-4">
+                                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"
+                                            placeholder="Your Message...." required></textarea>
+                                    </div>
+                                    <div
+                                        class="col-sm-12 d-flex flex-sm-row flex-column align-items-center justify-content-center">
+                                        <button type="submit" class="btn btn-primary me-sm-3 me-0 mb-sm-0 mb-3">
+                                            Reserve Table</button>
+                                        <button type="button" class="btn btn-outline" data-bs-dismiss="modal">Cancel
+                                            Reservation</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- partnership-section overview -->
+    <section class="section-sm section-bg-secondry">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="swiper partner-swiper" id="swiper3">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/1.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/2.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/3.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/4.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/5.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/6.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/7.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/8.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/9.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="./images/cafe-logos/10.png" alt="cold-coffee" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer-section -->
+    <footer class="section-sm pb-4 section-bg-light">
+        <div class="container">
+            <div class="row text-center justify-content-center">
+                <div class="col-lg-10 col-12 mb-4">
+                    <a class="d-flex justify-content-center align-items-end text-decoration-none" href="#">
+                        <img src="./images/logo.png" alt="Logo" height="70">
+                        <h5 class="fw-bold text-secondary">Café Amour</h5>
+                    </a>
+                    <P class="text-muted">A Café Experience Designed to Awaken Your Senses</P>
+                    <div class="text-center">
+                        <ul class="list-group flex-row flex-wrap gap-3 justify-content-evenly align-items-center">
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Home</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">About Us</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Categories</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Gallery</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Blog</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Book a Table</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <hr>
+                <div class="col-md-4 col-12 mb-3 text-md-start text-center">
+                    <h5 class="fw-semibold mb-2 text-secondary">Address</h5>
+                    <p class="m-0 text-primary">82,Rosewood Avenue Willow Creek,</p>
+                    <p class="m-0 text-primary">United States CA 90231 </p>
+                </div>
+                <div class="col-md-4 col-12 mb-3 text-md-start text-center">
+                    <h5 class="fw-semibold mb-2 text-secondary">CONTACT US</h5>
+                    <ul class="list-group">
+                        <li class="item-list list-unstyled mb-2">
+                            <span class="sub-info text-primary"><i class="ri-phone-line"></i>+1 123 456 7890</span>
+                        </li>
+                        <li class="item-list list-unstyled">
+                            <span class="sub-info text-break text-primary"><i
+                                    class="ri-mail-line"></i>caféamour@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-12 mb-sm-3 text-md-start text-center">
+                    <h5 class="fw-semibold mb-2 text-secondary">Our newsletter</h5>
+                    <p class="text-primary">join our newsletter to receive exclusive updates,and news!</p>
+                    <form>
+                        <div class="d-lg-flex align-items-lg-center">
+                            <input type="email" class="form-control mb-lg-0 mb-2 me-lg-2 me-0"
+                                placeholder="Enter Your Email" name="newsletter" aria-label="Email address">
+                            <button type="button" class="btn  btn-primary">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-12">
+                    <div class="d-flex flex-md-row flex-column justify-content-between align-items-center">
+                        <div class="footer-social-icon">
+                            <span class="footer-icon  d-inline-block me-3"><i class="ri-youtube-line fs-3"></i></span>
+                            <span class="footer-icon  d-inline-block me-3"><i class="ri-google-line fs-3"></i></span>
+                            <span class="footer-icon  d-inline-block me-3"><i class="ri-facebook-box-line fs-3"></i></span>
+                            <span class="footer-icon  d-inline-block"><i class="ri-instagram-line fs-3"></i></span>
+                        </div>
+                        <ul class="d-sm-flex list-unstyled mb-0 text-center">
+                            <li class="item-list me-sm-4">
+                                <a class="text-decoration-none  text-primary" href="#">Privacy Policy</a>
+                            </li>
+                            <li class="item-list">
+                                <a class="text-decoration-none  text-primary" href="#">Terms of Use</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-12">
+                    <p class="text-primary text-center m-0">&copy; 2025caféamour. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sign in modal -->
+    <section class="auth-section">
+        <div class="modal fade" id="exampleModalToggle" tabindex="-1" aria-labelledby="exampleModalToggleLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content overflow-hidden position-relative">
+                    <div class="modal-body auth-img p-0">
+                        <div class="row">
+                            <div class="col-lg-6 offset-lg-6 col-12 section-bg-light">
+                                <div class="modal-form">
+                                    <h1 class="text-center fw-bold text-primary">Sign Up</h1>
+                                    <p class="text-center text-muted mb-4">Create your new account</p>
+                                    <button type="button" class="btn btn-close top-0 end-0 position-absolute mt-2"
+                                        data-bs-dismiss="modal" aria-label="Close"></button>
+                                    <form class="row">
+                                        <div class="col-12 mb-3">
+                                            <input type="text" class="form-control" placeholder="Full Name"
+                                                id="validationDefault01">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="email" class="form-control" placeholder="Email Address"
+                                                id="inputEmail06">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="password" id="inputPassword6" class="form-control"
+                                                aria-describedby="passwordHelpInline" placeholder="Password">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="password" id="inputPassword7" class="form-control mb-2"
+                                                aria-describedby="passwordHelpInline" placeholder="Confirm Password">
+                                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                            <label class="form-check-label" for="exampleCheck1"> Remember Me</label>
+                                        </div>
+                                        <div class="col-12 text-center">
+                                            <a href="./index.html" class="btn btn-custom rounded-5 w-100"
+                                                type="button">Register</a>
+                                        </div>
+                                        <div class="col-12 my-4">
+                                            <h6
+                                                class="underline-after text-center text-muted mb-0 position-relative z-0">
+                                                <span class="position-relative z-1 section-bg-light px-2">or continue
+                                                    with</span>
+                                            </h6>
+                                        </div>
+                                        <div class="col-12 mb-4">
+                                            <div class="d-flex justify-content-evenly">
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-facebook-circle-fill fs-2"></i>
+                                                </div>
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-google-fill fs-2"></i>
+                                                </div>
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-apple-fill fs-2"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <p id="signupHelpInline" class="form-text text-center">Already have an
+                                                account? <a href="./login.html" class="fw-bold text-danger-emphasis"
+                                                    data-bs-target="#exampleModalToggle2" data-bs-toggle="modal">Log
+                                                    In</a> </p>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="exampleModalToggle2" tabindex="-1" aria-labelledby="exampleModalToggleLabel2"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content overflow-hidden position-relative">
+                    <div class="modal-body auth-img p-0">
+                        <div class="row">
+                            <div class="col-lg-6 offset-lg-6 col-12 section-bg-light">
+                                <div class="modal-form auth-form">
+                                    <h1 class="text-primary text-center fw-bold ">Login</h6>
+                                        <p class="text-center text-muted mb-4">Login to your account</p>
+                                        <button type="button" class="btn btn-close top-0 end-0 mt-2 position-absolute"
+                                            data-bs-dismiss="modal" aria-label="Close"></button>
+                                        <form class="row">
+                                            <div class="col-12 mb-3">
+                                                <input type="email" class="form-control" placeholder="Email Address"
+                                                    id="inputEmail07">
+                                            </div>
+                                            <div class="col-12 mb-3">
+                                                <input type="password" id="inputPassword8" class="form-control mb-2"
+                                                    aria-describedby="passwordHelpInline" placeholder="Password">
+                                                <a href="#"
+                                                    class="text-decoration-none fw-semibold text-danger-emphasis">Forget
+                                                    Password?</a>
+                                            </div>
+                                            <div class="col-12 text-center">
+                                                <a href="./index.html" class="btn btn-primary rounded-5 w-100"
+                                                    type="button">Login</a>
+                                            </div>
+                                            <div class="col-12 my-4">
+                                                <h6
+                                                    class="underline-after text-center text-muted mb-0 position-relative z-0">
+                                                    <span class="position-relative z-1 section-bg-light px-2">or
+                                                        continue with</span>
+                                                </h6>
+                                            </div>
+                                            <div class="col-12 d-flex justify-content-evenly mb-4">
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-facebook-circle-fill fs-2"></i>
+                                                </div>
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-google-fill fs-2"></i>
+                                                </div>
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-apple-fill fs-2"></i>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <p id="signupHelpInline" class="form-text text-center">Don't haccount?
+                                                    <a href="./login.html" class="fw-bold  text-danger-emphasis"
+                                                        data-bs-target="#exampleModalToggle"
+                                                        data-bs-toggle="modal">Create Account</a> </p>
+                                            </div>
+                                        </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>

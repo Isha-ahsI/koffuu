@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Information</title>
+    <link rel="icon" type="image/png" href="./Images/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-xl p-0 fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="./index.html">
+                <img src="./images/logo.png" alt="Logo" height="50" class="mb-md-3">
+                <h6 class="mb-0 fw-bold d-none d-md-block">Café Amour</h6>
+            </a>
+            <div class="d-xl-none  ms-auto d-flex align-items-center gap-2 ms-2">
+                <a href="./cart.html"
+                    class="text-decoration-none position-relative pe-3 link-body-emphasis fw-semibold">
+                    <i class="ri-shopping-cart-2-line fs-3"></i>
+                    <span
+                        class="position-absolute top-0 translate-middle badge p-1 mt-1 rounded-circle bg-danger text-white order-count">0+</span>
+                </a>
+                <button type="button" class="btn btn-primary text-nowrap" data-bs-toggle="modal"
+                    data-bs-target="#exampleModalToggle">Sign Up</button>
+            </div>
+            <button class="navbar-toggler p-1 fs-2 ms-2" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="ri-menu-line navbar-icon"></i>
+            </button>
+            <div class="collapse navbar-collapse navbar-custom" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="./index.html#about">About Us</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link text-nowrap dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="./index.html#categories">Beverages</a></li>
+                            <li><a class="dropdown-item" href="./index.html#categories">Bakery</a></li>
+                            <li><a class="dropdown-item" href="./index.html#categories">Desserts</a></li>
+                            <li><a class="dropdown-item" href="./index.html#categories">Snacks & Light Bites</a></li>
+                            <li><a class="dropdown-item" href="./index.html#categories">Specials</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="./index.html#gallery">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="./index.html#blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="./index.html#reservation">Book a Table</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-nowrap" href="./contactus.html">Contact Us</a>
+                    </li>
+                </ul>
+                <div class="d-none d-xl-flex align-items-center ms-auto" id="navbarSupportedContent">
+                    <a href="./cart.html"
+                        class="text-decoration-none position-relative pe-3 link-body-emphasis fw-semibold">
+                        <i class="ri-shopping-cart-2-line fs-3"></i>
+                        <span
+                            class="position-absolute top-0 translate-middle badge  p-1 mt-1  rounded-circle bg-danger text-white order-count">0+</span>
+                    </a>
+                    <button type="button" class="btn btn-primary text-nowrap" data-bs-toggle="modal"
+                        data-bs-target="#exampleModalToggle">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- image-overlay section -->
+    <section>
+        <div class="img-effect hero-secondary-img position-relative">
+            <div class="overlay position-absolute"></div>
+            <div
+                class="d-flex flex-column justify-content-center align-items-center position-absolute text-center top-0 start-0 w-100 h-100 z-2">
+                <h1 class="text-light fw-bold text-center mt-5 mb-4 fs-50">Freshly Delivered, Just for You</h1>
+                <div aria-label="breadcrumb">
+                    <ol class="breadcrumb justify-content-center">
+                        <li class="breadcrumb-item"><a href="./index.html"
+                                class="text-decoration-none text-light">Home</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Delivery Information</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- process section -->
+    <section class="section-sm pb-0 deliveryinfo-process-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-10">
+                    <h5 class="text-center fw-bold mb-5 text-muted">checkout</h5>
+                    <div class="d-flex align-items-center justify-content-between mt-3 mb-2">
+                        <div class="text-center">
+                            <div
+                                class="d-inline-block border border-3 border-success-subtle text-white bg-success rounded-circle m-0 px-2 py-1 z-1">
+                                <i class="ri-check-double-line"></i></div>
+                            <p class="mt-2">Shipping</p>
+                        </div>
+                        <div class="text-center flex-grow-1  process-line position-relative">
+                            <p
+                                class="d-inline-block border border-3 border-success-subtle text-white bg-success rounded-circle m-0 px-2 z-1">
+                                2</p>
+                            <p class="mt-2">Delivery</p>
+                        </div>
+                        <div class="text-center">
+                            <p
+                                class="d-inline-block border border-3 border-dark-subtle text-body-tertiary bg-white rounded-circle m-0 px-2 z-1">
+                                3</p>
+                            <p class="mt-2">Payment</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- delivery-info section -->
+    <section class="section-sm">
+        <div class="container">
+            <div class="row  justify-content-center align-items-center">
+                <div class="col-lg-6 offset-lg-0 col-md-10">
+                    <div class="mb-3">
+                        <i class="ri-arrow-right-s-line fs-5"></i><a href="./cart.html"
+                            class="text-decoration-none text-danger-emphasis fw-semibold">Back to Cart</a>
+                    </div>
+                    <div class="info-form mb-5">
+                        <div class="text-center mb-4">
+                            <h2 class="fw-bold text-gradiant">Delivery Information</h2>
+                        </div>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <input type="text" class="form-control" placeholder="First Name"
+                                        aria-label="Firstname">
+                                </div>
+                                <div class="col-md-6 mb-lg-0 mb-4">
+                                    <input type="text" class="form-control" placeholder="Last Name"
+                                        aria-label="Lastname">
+                                </div>
+                                <div class="col-12 mb-4">
+                                    <input type="email" class="form-control" id="inputEmail4"
+                                        placeholder="Email Address">
+                                </div>
+                                <div class="col-12 mb-4">
+                                    <textarea class="form-control" placeholder="Address"
+                                        id="floatingTextarea"></textarea>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <select id="inputCity" class="form-select">
+                                        <option>Choose City</option>
+                                        <option>San Francisco</option>
+                                        <option>Sydney</option>
+                                        <option>Mumbai</option>
+                                        <option>Munich</option>
+                                        <option>Petaling Jaya</option>
+                                        <option>Guadalajara</option>
+                                        <option>Bangkok</option>
+                                        <option>Osaka</option>
+                                        <option>Milan</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <select id="inputState" class="form-select">
+                                        <option>Choose State</option>
+                                        <option>California</option>
+                                        <option>New South Wales</option>
+                                        <option>Maharashtra</option>
+                                        <option>Bavaria</option>
+                                        <option>Jalisco</option>
+                                        <option>Bangkok Metropolitan</option>
+                                        <option>Osaka Prefecture</option>
+                                        <option>Lombardy</option>
+                                        <option>Berlin </option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6 mb-4">
+                                    <input type="text" class="form-control" id="inputZipcode" placeholder="Zipcode">
+                                </div>
+                                <div class="col-md-6 mb-lg-0 mb-4">
+                                    <select id="inputCountry" class="form-select">
+                                        <option selected>Choose Country</option>
+                                        <option>United States</option>
+                                        <option>Canada</option>
+                                        <option>United Kingdom</option>
+                                        <option>Australia</option>
+                                        <option>India</option>
+                                        <option>Mexico</option>
+                                        <option>Malaysia</option>
+                                        <option>South Korea</option>
+                                        <option>Brazil</option>
+                                        <option>Thailand</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-12 mb-4">
+                                    <input type="text" class="form-control" id="inputPhone1" placeholder="Phone Number">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-5 offset-lg-1 col-md-10">
+                    <h3 class="border-start border-primary border-5 ps-2 mb-3 text-gradiant fw-bold">Cart Total</h3>
+                    <div class="table-responsive">
+                        <table class="table table-hover table-order-summary">
+                            <tbody>
+                                <tr>
+                                    <td scope="row">Subtotal</td>
+                                    <td scope="col" class="text-end">$590</td>
+                                </tr>
+                                <tr>
+                                    <td scope="row">Discount</td>
+                                    <td scope="col" class="text-end">0%</td>
+                                </tr>
+                                <tr>
+                                    <td scope="row">Delivery Fee</td>
+                                    <td scope="col" class="text-end">$50</td>
+                                </tr>
+                                <tr>
+                                    <th scope="row">Total Amount</th>
+                                    <th scope="col" class="text-end">$640</th>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <a href="./payment.html" class="btn btn-primary">PROCEED TO PAYMENT</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- newsletter section -->
+    <section class="newsletter section-bg-dark">
+        <div class="img-effect newsletter-img position-relative">
+            <div class="overlay position-absolute"></div>
+            <div
+                class="d-flex flex-column justify-content-center align-items-center position-absolute text-center top-0 start-0 w-100 h-100 z-2">
+                <h5 class="text-light text-center mb-4">Our Newsletter</h5>
+                <h1 class="text-light fw-bold text-center mb-0">Subscribe to Our Newsletter to Get</h1>
+                <h1 class="text-light fw-bold text-center">Updates on Our Latest Offers</h1>
+                <p class="text-center text-white mb-5">Get 25% off on your first order just by subscribing to our
+                    newsletter </p>
+                <form>
+                    <div class="d-md-flex align-items-md-center">
+                        <input type="email"
+                            class="form-control bg-white rounded-5 shadow-none border-0 me-md-2 mb-lg-0 mb-2"
+                            placeholder="Enter Your Email" aria-label="Email address">
+                        <button type="button" class="btn btn-custom align-self-center rounded-5">Subscribe</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer-section -->
+    <footer class="section-sm pb-4 section-bg-light">
+        <div class="container">
+            <div class="row text-center justify-content-center">
+                <div class="col-lg-10 col-12 mb-4">
+                    <a class="d-flex justify-content-center align-items-end text-decoration-none" href="#">
+                        <img src="./images/logo.png" alt="Logo" height="70">
+                        <h5 class="fw-bold text-secondary">Café Amour</h5>
+                    </a>
+                    <P class="text-muted">A Café Experience Designed to Awaken Your Senses</P>
+                    <div class="text-center">
+                        <ul class="list-group flex-row flex-wrap gap-3 justify-content-evenly align-items-center">
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Home</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">About Us</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Categories</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Gallery</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Blog</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Book a Table</a>
+                            </li>
+                            <li class="item-list list-unstyled">
+                                <a class="footer-nav-link text-decoration-none d-inline-block" href="#">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <hr>
+                <div class="col-md-4 col-12 mb-3 text-md-start text-center">
+                    <h5 class="fw-semibold mb-2 text-secondary">Address</h5>
+                    <p class="m-0 text-primary">82,Rosewood Avenue Willow Creek,</p>
+                    <p class="m-0 text-primary">United States CA 90231 </p>
+                </div>
+                <div class="col-md-4 col-12 mb-3 text-md-start text-center">
+                    <h5 class="fw-semibold mb-2 text-secondary">CONTACT US</h5>
+                    <ul class="list-group">
+                        <li class="item-list list-unstyled mb-2">
+                            <span class="sub-info text-primary"><i class="ri-phone-line"></i>+1 123 456 7890</span>
+                        </li>
+                        <li class="item-list list-unstyled">
+                            <span class="sub-info text-break text-primary"><i
+                                    class="ri-mail-line"></i>caféamour@gmail.com</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-12 mb-sm-3 text-md-start text-center">
+                    <h5 class="fw-semibold mb-2 text-secondary">Our newsletter</h5>
+                    <p class="text-primary">join our newsletter to receive exclusive updates,and news!</p>
+                    <form>
+                        <div class="d-lg-flex align-items-lg-center">
+                            <input type="email" class="form-control mb-lg-0 mb-2 me-lg-2 me-0"
+                                placeholder="Enter Your Email" name="newsletter" aria-label="Email address">
+                            <button type="button" class="btn  btn-primary">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-12">
+                    <div class="d-flex flex-md-row flex-column justify-content-between align-items-center">
+                        <div class="footer-social-icon">
+                            <span class="footer-icon  d-inline-block me-3"><i class="ri-youtube-line fs-3"></i></span>
+                            <span class="footer-icon  d-inline-block me-3"><i class="ri-google-line fs-3"></i></span>
+                            <span class="footer-icon  d-inline-block me-3"><i
+                                    class="ri-facebook-box-line fs-3"></i></span>
+                            <span class="footer-icon  d-inline-block"><i class="ri-instagram-line fs-3"></i></span>
+                        </div>
+                        <ul class="d-sm-flex list-unstyled mb-0 text-center">
+                            <li class="item-list me-sm-4">
+                                <a class="text-decoration-none  text-primary" href="#">Privacy Policy</a>
+                            </li>
+                            <li class="item-list">
+                                <a class="text-decoration-none  text-primary" href="#">Terms of Use</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="row">
+                <div class="col-12">
+                    <p class="text-primary text-center m-0">&copy; 2025caféamour. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   <!-- Sign in modal -->
+    <section class="auth-section">
+        <div class="modal fade" id="exampleModalToggle" tabindex="-1" aria-labelledby="exampleModalToggleLabel"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content overflow-hidden position-relative">
+                    <div class="modal-body auth-img p-0">
+                        <div class="row">
+                            <div class="col-lg-6 offset-lg-6 col-12 section-bg-light">
+                                <div class="modal-form">
+                                    <h1 class="text-center fw-bold text-primary">Sign Up</h1>
+                                    <p class="text-center text-muted mb-4">Create your new account</p>
+                                    <button type="button" class="btn btn-close top-0 end-0 position-absolute mt-2"
+                                        data-bs-dismiss="modal" aria-label="Close"></button>
+                                    <form class="row">
+                                        <div class="col-12 mb-3">
+                                            <input type="text" class="form-control" placeholder="Full Name"
+                                                id="validationDefault01">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="email" class="form-control" placeholder="Email Address"
+                                                id="inputEmail06">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="password" id="inputPassword6" class="form-control"
+                                                aria-describedby="passwordHelpInline" placeholder="Password">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="password" id="inputPassword7" class="form-control mb-2"
+                                                aria-describedby="passwordHelpInline" placeholder="Confirm Password">
+                                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                                            <label class="form-check-label" for="exampleCheck1"> Remember Me</label>
+                                        </div>
+                                        <div class="col-12 text-center">
+                                            <a href="./index.html" class="btn btn-primary rounded-5 w-100"
+                                                type="button">Register</a>
+                                        </div>
+                                        <div class="col-12 my-4">
+                                            <h6
+                                                class="underline-after text-center text-muted mb-0 position-relative z-0">
+                                                <span class="position-relative z-1 section-bg-light px-2">or continue
+                                                    with</span>
+                                            </h6>
+                                        </div>
+                                        <div class="col-12 mb-4">
+                                            <div class="d-flex justify-content-evenly">
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-facebook-circle-fill fs-2"></i>
+                                                </div>
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-google-fill fs-2"></i>
+                                                </div>
+                                                <div class="auth-icon-wrapper">
+                                                    <i class="ri-apple-fill fs-2"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <p id="signupHelpInline" class="form-text text-center">Already have an
+                                                account? <a href="./login.html" class="fw-bold text-danger-emphasis"
+                                                    data-bs-target="#exampleModalToggle2" data-bs-toggle="modal">Log
+                                                    In</a> </p>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="exampleModalToggle2" tabindex="-1" aria-labelledby="exampleModalToggleLabel2"
+            aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-xl">
+                <div class="modal-content overflow-hidden position-relative">
+                    <div class="modal-body auth-img p-0">
+                        <div class="row">
+                            <div class="col-lg-6 offset-lg-6 col-12 section-bg-light">
+                                <div class="modal-form auth-form">
+                                    <h1 class="text-primary text-center fw-bold ">Login</h6>
+                                    <p class="text-center text-muted mb-4">Login to your account</p>
+                                    <button type="button" class="btn btn-close top-0 end-0 mt-2 position-absolute"
+                                            data-bs-dismiss="modal" aria-label="Close"></button>
+                                    <form class="row">
+                                        <div class="col-12 mb-3">
+                                            <input type="email" class="form-control" placeholder="Email Address"
+                                                    id="inputEmail07">
+                                        </div>
+                                        <div class="col-12 mb-3">
+                                            <input type="password" id="inputPassword8" class="form-control mb-2"
+                                                    aria-describedby="passwordHelpInline" placeholder="Password">
+                                            <a href="#"
+                                                    class="text-decoration-none fw-semibold text-danger-emphasis">Forget
+                                                    Password?</a>
+                                        </div>
+                                        <div class="col-12 text-center">
+                                            <a href="./index.html" class="btn btn-primary rounded-5 w-100"
+                                                    type="button">Login</a>
+                                        </div>
+                                        <div class="col-12 my-4">
+                                            <h6 class="underline-after text-center text-muted mb-0 position-relative z-0">
+                                                <span class="position-relative z-1 section-bg-light px-2">or continue with</span>
+                                            </h6>
+                                        </div>
+                                        <div class="col-12 d-flex justify-content-evenly mb-4">
+                                            <div class="auth-icon-wrapper">
+                                                <i class="ri-facebook-circle-fill fs-2"></i>
+                                            </div>
+                                            <div class="auth-icon-wrapper">
+                                                <i class="ri-google-fill fs-2"></i>
+                                                </div>
+                                            <div class="auth-icon-wrapper">
+                                                <i class="ri-apple-fill fs-2"></i>
+                                            </div>
+                                        </div>
+                                        <div class="col-12">
+                                            <p id="signupHelpInline" class="form-text text-center">Don't haccount? <a href="./login.html"
+                                            class="fw-bold  text-danger-emphasis"
+                                            data-bs-target="#exampleModalToggle"
+                                            data-bs-toggle="modal">Create Account</a> </p>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./JS/script.js"></script>
+</body>
+
+</html>

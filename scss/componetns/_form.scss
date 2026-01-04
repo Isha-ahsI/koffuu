@@ -1,0 +1,68 @@
+//form.scss
+form{
+    .form-control, .form-select{
+        border:1px solid $gray-600;
+        border-radius: $border-radius-lg;
+        padding: 12px 15px;
+        background-color: transparent;
+
+        &:focus{
+            background-color: transparent;
+            border:1px solid $gray-600;
+            box-shadow: none;
+        }
+        
+    }
+    .form-check-input{
+        border:1px solid $gray-600; 
+        background-color: transparent;
+        &:checked{
+           background-color: $gray-800;
+           border:1px solid $gray-600; 
+        }
+        &:focus{
+            box-shadow: none;
+            border:1px solid $gray-600;
+        }
+    }
+    .input-group{
+        .form-control{
+            padding:15px 10px 15px 40px;
+            background-color: lighten($gray-600, 35%);
+        }
+    }
+}
+
+
+.item-section{
+    form{
+        .btn{
+            &.btn-primary{
+                &:hover{
+                    color: $gray-600;
+                    background-color: transparent;
+                    border-color: $gray-600;
+                }
+            }
+        }
+        .dropdown-menu{
+            background-color: $gray-200;
+            color: $gray-800;
+            border:1px solid $gray-800;
+            .dropdown-item{
+                color: $gray-800;
+                &:hover{
+                     background-color: $gray-800;
+                     color: $gray-200;
+                }
+            }
+            .form-check-input{
+                border: 2px solid $gray-800;
+            }
+        }
+        .form-select{
+            background-color: lighten($gray-600, 35%);
+            color:$gray-800 ;
+        }
+    }
+}

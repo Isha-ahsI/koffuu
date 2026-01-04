@@ -1,0 +1,17 @@
+//breadcrumb.scss
+.breadcrumb{
+    .breadcrumb-item{
+        color: $gray-100;
+        font-weight:$font-weight-semibold;
+        font-size: $font-size-base*1.25;
+       &::before {
+            content: $breadcrumb-divider;
+            color: $gray-100;
+        }
+        &:first-child {
+            &::before {
+                display: none;
+            }
+        }
+    }
+}

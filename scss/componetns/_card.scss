@@ -1,0 +1,55 @@
+// card.scss
+
+.card {
+    background-color: $gray-200;
+    .card-title,.card-amount{
+        color: $gray-800;
+        font-weight:$font-weight-semibold ;
+    }
+    &.item-card{
+        box-shadow: $box-shadow;
+        .card-text{
+            color:$dark;
+        }
+    }
+    &.testimonial-card{
+        padding: 20px;
+        border:  transparent;
+        .card-title,.card-text{
+            transition: all ease 0.8s;
+        }
+        &::before{
+            content: "";
+            position: absolute;
+            height: 100%;
+            width:2%;
+            background-color: $gray-600;
+            left: 0;
+            top:0;
+            z-index: 0;
+            transition: all ease 0.8s;
+            &:hover{
+                width: 100%;
+            }
+        }
+        &::after{
+            content: "❞";
+                position: absolute;
+                top: 0px;
+                right: 10px;
+                font-size: 50px;
+                color: $gray-800;
+                opacity: 0.5;
+                z-index: 1;
+        }
+        &:hover{
+            .card-title,.card-text{
+                color: $gray-200 !important;
+            }
+            &::before{
+                width: 100%;
+            }
+        }
+   }
+}
+

@@ -1,0 +1,15 @@
+//footer.scss
+
+footer{
+    .footer-nav-link,.footer-icon{
+        color:$gray-800;
+        transition: all linear 0.4s;
+        font-weight: $font-weight-medium;
+        cursor: pointer;
+        &:hover{
+            transform: translateY(-5px);
+            color: $gray-600;
+        }
+        
+    }
+}

@@ -1,0 +1,40 @@
+//swiper.scss
+.swiper{
+    &.category-swiper{
+        .swiper-wrapper{
+            padding-bottom:3rem;
+        }
+        
+        .swiper-button-prev,.swiper-button-next{
+            color:$white;
+            padding-bottom:3rem;
+        }
+
+        .swiper-pagination{
+            .swiper-pagination-bullet{
+                background-color: $gray-800 !important;
+            }
+        }
+    }
+    
+    &.testimonial-swiper{
+        
+        .swiper-wrapper{
+            padding-bottom:5rem;
+           
+        }
+        
+        .swiper-pagination{
+            .swiper-pagination-bullet{
+                background-color: $gray-100;
+            }
+        }
+    }
+    
+    &.partner-swiper{
+        .swiper-wrapper{
+            transition-timing-function: linear !important;
+           
+        }
+    }
+}

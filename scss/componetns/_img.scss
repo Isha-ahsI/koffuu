@@ -1,0 +1,217 @@
+//img.scss
+.aboutus-img {
+     border: 5px solid $white;
+    transition: $transition-base;
+
+    &.img-1 {
+        width: 50%;
+        display: block;
+        position: relative;
+        z-index: 1;
+        margin-left: auto;
+    }
+
+    &.img-2 {
+        width: 60%;
+        position: absolute;
+        top: -10%;
+        z-index: 2;
+    }
+
+    &.img-3 {
+        width: 60%;
+        position: absolute;
+        bottom: -10%;
+        z-index: 0;
+    }
+
+    &:hover {
+        scale: 1.1;
+    }
+
+}
+
+.category-card{
+    .category-img{
+         border-radius:$border-radius-lg;
+        .overlay{
+            position: absolute;
+            top:100%;
+            height: 100%;
+            width: 100%;
+            background-color:rgba($gray-900, 0.7);
+            transform: translateY(100%);
+            transition: all 0.5s linear;
+            z-index: 1;
+        }
+        .img-text{
+             position: absolute;
+             top:100%;
+             left: 50%;
+             transition: all 0.5s linear;
+             z-index: 2;
+             transform: translateX(-50%);
+        }
+        &:hover{
+            .overlay{
+                top:0%;
+                transform: translateY(0%);
+            }
+            
+            .img-text{
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+        }
+    }
+}
+
+.gallery-card{
+    transition: all 1s ease;
+    .gallery-img{
+        border-radius:$border-radius-lg;
+        .overlay{
+            position: absolute;
+            top:50%;
+            left:50%;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+            background-color: rgba($gray-900, 0.5);
+            width: 0;
+            height: 0;
+            transition: all 1s ease; 
+        }
+        .img-text{
+            position: absolute;
+            top:50%;
+            left:50%;
+            transform: translate(-50%, -50%);
+            opacity: 0;
+            transition: all 1s ease;
+        }
+    }
+    &:hover {
+        scale: 0.9;
+        .overlay{
+            height: 100%; 
+            width: 100%; 
+            opacity: 1;
+            z-index: 1;
+        }
+        .img-text{
+            opacity: 1;
+            z-index: 2;
+        }
+    }
+}
+
+.testimonial-card{
+    .user-img{
+         width: 100px;
+          height: 100px;
+          border-radius: $border-radius-2xl;
+          object-fit: cover;
+          margin-right: 16px;
+    }
+}
+
+.user-avatars{
+    .user-image{
+        object-fit: cover;
+         width: 50px;
+         height: 50px;
+         border-radius:$border-radius-xxl;
+        overflow: hidden;
+        margin-left: -10px;
+     }
+     .user-image:first-child{
+         margin-left: 0;
+     }
+     .more{
+         background-color:$gray-600;
+         color:$gray-800;
+     }
+}
+
+.img-effect{
+    height: 80vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    .overlay{
+        height: 100%;
+        width: 100%;
+        background-color: rgba($black, 0.5);
+    }
+    &.booking-img{
+         background-image: url("../../images/booktable-img.jpg");
+    }
+    &.hero-secondary-img{
+        background-image: url("../../images/coffeebeans.jpeg");
+    }
+    &.newsletter-img{
+        background-image: url("../../images/newsletter-img.png");
+    }
+   
+}
+
+.newsletter:has(.img-effect) .newsletter-img {
+    height: 60vh;
+}
+
+.auth-section{
+    .auth-img{
+        height: 100%;
+        width: 100%;
+        background-image: url("../../images/auth-img2.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+}
+
+.order-item-row{
+    .table-img{
+        height: 80px;
+        width: 80px;
+    }
+}
+
+@media(min-width:776.00px){
+    .contact-wrapper{
+        .contact-img-wrapper{
+            .contact-img{
+                clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+            }
+            .clippath{
+                position: absolute;
+                top: 20px; 
+                left: 20px;
+                width: 100%;
+                height: 100%;
+                background-color: rgba($gray-800, 0.8); 
+                clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+                z-index: 1;
+            }
+        } 
+        .contact-form{
+            border:2px solid $gray-800;
+            border-radius: $border-radius-lg;
+            padding: 30px 20px;
+        }
+    }
+}
+
+@media (max-width:767.98px){
+    .contact-wrapper{
+        border:2px solid $gray-800;
+        border-radius: $border-radius-lg;
+        overflow: hidden;
+        .contact-form{
+             padding: 30px 20px;
+        }
+    }
+}
+
+
+

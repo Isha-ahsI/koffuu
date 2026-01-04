@@ -1,0 +1,66 @@
+// buttons.scss
+   .btn {
+      font-family: $font-family-base;
+      padding: $btn-padding-y $btn-padding-x ;
+      font-weight: $font-weight-semibold;
+      &.btn-primary {
+         color: $white;
+         background-color: $gray-800;
+         border:2px solid transparent;
+         &:hover{
+            background-color: transparent;
+            border:2px solid $gray-800;
+            color:$gray-800;
+         }
+      }
+      &.btn-outline{
+         color: $gray-600;
+         background-color: transparent;
+         border:2px solid $gray-600;
+         &:hover{
+            background-color: $gray-600;
+            border:2px solid $gray-600;
+            color:$gray-800;
+         }
+      }
+      &.btn-custom{
+         background-color:$gray-600;
+         border:2px solid transparent;
+         color: $gray-800;
+         padding: 10px 20px;
+         transition: all 0.4s ease-in-out;
+         &:hover{
+            color: $gray-600;
+            border:2px solid  $gray-600;
+            background-color: transparent;
+            padding: 10px 20px;
+         }
+      }
+      &.btn-success{
+         &:hover{
+            background-color: transparent;
+            color:lighten($success, 10%);
+            border: 1px solid $success;
+         }
+      }
+      &.btn-close{
+         &:focus{
+            box-shadow: none;
+         }
+      }
+      @media (min-width:768px) and (max-width: 991.98px) {
+         padding: 0.55rem 0.75rem; 
+         font-size: 0.90rem;
+      }
+      @media (min-width:576px)and (max-width:767.98px)  {
+         padding: 0.50rem 0.70rem; 
+         font-size: 0.80rem;
+      }
+      @media (max-width:575.98px) {
+         padding: 0.45rem 0.65rem; 
+         font-size: 0.75rem;
+      }
+   }
+
+
+    

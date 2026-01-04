@@ -1,0 +1,10 @@
+//modal.scss
+.modal{
+   backdrop-filter: blur(12px);
+}
+
+.auth-section{
+   .modal-form{
+        padding: 20px 40px;
+   }
+}

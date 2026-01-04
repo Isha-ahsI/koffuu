@@ -1,0 +1,17 @@
+//badge.scss
+
+.badge{
+    background-color:$gray-600;
+    color: $white;
+    padding: $badge-padding-y $badge-padding-x;
+    border-radius: $border-radius-pill;
+    &:hover{
+         background-color: $gray-800;
+         color:$gray-100;
+         
+    }
+    @media (max-width: 767.98px) {
+        padding: 0.45rem 0.65rem; 
+        font-size: 0.75rem;
+    }
+}

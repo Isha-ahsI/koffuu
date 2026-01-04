@@ -1,0 +1,50 @@
+// navbar.scss
+
+.navbar {
+    background-color: lighten($gray-600, 30%);
+    .navbar-nav{
+        .nav-item{
+            .nav-link {
+                padding: $nav-link-padding-y $nav-link-padding-x ;
+                font-weight: $font-weight-semibold;
+                &:hover {
+                    color: $nav-link-hover-color;
+                }
+                @media(max-width: 1200px) {
+                    padding: $nav-link-padding-y 0.5rem ;
+                }
+                @media(max-width: 992px) {
+                    padding: $nav-link-padding-y 0rem ;
+                }
+            }
+            &.dropdown{
+               .dropdown-menu{
+                    background-color: $gray-200;
+                    color: $gray-800;
+                    border:1px solid $gray-800;
+                    .dropdown-item{
+                        color: $gray-800;
+                        &:hover{
+                            background-color: $gray-800;
+                            color: $gray-200;
+                        }
+                    }
+               }
+            }
+        }
+    }
+    .nav-link,
+    .navbar-brand {
+        color: $nav-link-color ;
+    }
+
+
+    .navbar-toggler {
+        border: 1px solid $gray-800;
+        color: $gray-800;
+
+        &:focus {
+            box-shadow: none;
+        }
+    }
+}
